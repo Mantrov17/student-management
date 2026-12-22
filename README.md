@@ -25,4 +25,4 @@ npm run preview
 
 ## GitHub Pages
 
-db.json — только вымышленные тестовые данные.
+https://mantrov17.github.io/student-management/
