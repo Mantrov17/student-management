@@ -1,0 +1,109 @@
+body.body--light {
+  --app-background: #f7f8fa;
+  --app-surface: #fff;
+  --app-muted: #56616f;
+  --app-banner: #eef2f6;
+  --app-error-bg: #ffebee;
+  --app-error-text: #b71c1c;
+}
+
+body.body--dark {
+  --app-background: #14171c;
+  --app-surface: #1d2229;
+  --app-muted: #b8c2ce;
+  --app-banner: #252c35;
+  --app-error-bg: #402528;
+  --app-error-text: #ffb4b8;
+}
+
+body.body--light, body.body--dark {
+  background: var(--app-background);
+}
+
+.app-surface {
+  background: var(--app-surface);
+}
+
+.app-muted {
+  color: var(--app-muted);
+}
+
+.app-banner {
+  background: var(--app-banner);
+}
+
+.app-error {
+  background: var(--app-error-bg);
+  color: var(--app-error-text);
+}
+
+.body--dark .text-primary {
+  color: #90caf9 !important;
+}
+
+.body--dark .text-negative {
+  color: #ff9a9e !important;
+}
+
+.body--dark .text-positive {
+  color: #89d3a6 !important;
+}
+
+.app-toolbar-title {
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.student-actions {
+  white-space: nowrap;
+}
+
+.student-name {
+  overflow-wrap: anywhere;
+}
+
+.student-details .q-item__section--side {
+  max-width: 55%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.student-details .q-badge {
+  white-space: normal;
+  text-align: center;
+}
+
+@media (max-width: 599px) {
+  .student-stepper .q-stepper__step-inner {
+    padding: 16px;
+  }
+}
+
+.page-size-select {
+  min-width: 144px;
+}
+
+.body--dark .q-item--active,
+.body--dark .q-router-link--active,
+.body--dark .q-field--focused .q-field__label,
+.body--dark .q-stepper__tab--active .q-stepper__title,
+.body--dark .q-stepper__tab--done .q-stepper__title {
+  color: #90caf9;
+}
+
+.body--dark .q-field--focused .q-field__control::after {
+  border-color: #90caf9;
+}
+
+.q-badge.bg-positive {
+  background: #19723b !important;
+}
+
+.q-badge.bg-negative {
+  background: #b71c1c !important;
+}
+
+.q-badge.bg-orange-8 {
+  background: #a64c08 !important;
+}

@@ -1,0 +1,32 @@
+{
+  "name": "quasar-session-11",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Учебное приложение Quasar",
+  "productName": "Student Management",
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "postinstall": "quasar prepare",
+    "api": "json-server --watch db.json --port 3000 --host 127.0.0.1",
+    "preview": "vite preview --outDir dist/spa --host 127.0.0.1 --port 8080 --strictPort"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.16.0",
+    "pinia": "^3.0.4",
+    "quasar": "^2.18.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0",
+    "axios": "^1.0.0"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^2.0.0",
+    "json-server": "0.17.4",
+    "vite": "8.4.5"
+  },
+  "engines": {
+    "node": "^22.22.0 || ^24.0.0 || ^26.0.0",
+    "npm": ">= 10"
+  }
+}

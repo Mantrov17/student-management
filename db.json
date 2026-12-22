@@ -1,0 +1,114 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Михаил",
+      "group": "ИВТ-101",
+      "grade": 80,
+      "addedAt": "2026-09-01",
+      "enrollmentDate": "2025-09-01",
+      "status": "active",
+      "expelledReason": "",
+      "leaveEndDate": "",
+      "history": [
+        {
+          "date": "2026-09-01",
+          "action": "Студент добавлен в систему"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Екатерина",
+      "group": "ИВТ-102",
+      "grade": 90,
+      "addedAt": "2026-09-03",
+      "enrollmentDate": "2025-09-01",
+      "status": "active",
+      "expelledReason": "",
+      "leaveEndDate": "",
+      "history": [
+        {
+          "date": "2026-09-03",
+          "action": "Студент добавлен в систему"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Дмитрий",
+      "group": "ИВТ-101",
+      "grade": 55,
+      "addedAt": "2026-09-05",
+      "enrollmentDate": "2025-09-01",
+      "status": "leave",
+      "expelledReason": "",
+      "leaveEndDate": "2027-01-31",
+      "history": [
+        {
+          "date": "2026-09-05",
+          "action": "Студент добавлен в систему"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Анна",
+      "group": "ПИ-201",
+      "grade": 95,
+      "addedAt": "2026-09-08",
+      "enrollmentDate": "2025-09-01",
+      "status": "active",
+      "expelledReason": "",
+      "leaveEndDate": "",
+      "history": [
+        {
+          "date": "2026-09-08",
+          "action": "Студент добавлен в систему"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Алексей",
+      "group": "ИВТ-102",
+      "grade": 72,
+      "addedAt": "2026-09-10",
+      "enrollmentDate": "2025-09-01",
+      "status": "active",
+      "expelledReason": "",
+      "leaveEndDate": "",
+      "history": [
+        {
+          "date": "2026-09-10",
+          "action": "Студент добавлен в систему"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Мария",
+      "group": "ПИ-201",
+      "grade": 60,
+      "addedAt": "2026-09-12",
+      "enrollmentDate": "2025-09-01",
+      "status": "expelled",
+      "expelledReason": "По собственному желанию",
+      "leaveEndDate": "",
+      "history": [
+        {
+          "date": "2026-09-12",
+          "action": "Студент добавлен в систему"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "teacher",
+      "password": "12345",
+      "name": "Преподаватель"
+    }
+  ]
+}

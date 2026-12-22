@@ -1,0 +1,8 @@
+node_modules
+.quasar
+dist
+.idea
+.env.local
+.env
+.env.*
+!.env.example
